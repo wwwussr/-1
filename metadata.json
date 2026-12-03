@@ -1,0 +1,6 @@
+{
+  "name": "Справочник слесаря",
+  "description": "Инженерный справочник слесаря и наладчика: резьбы, свёрла, подшипники, марки металлов, допуски и посадки по ГОСТ и ISO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

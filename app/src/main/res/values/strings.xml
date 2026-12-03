@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Справочник слесаря</string>
+    <string name="nav_overview">Обзор</string>
+    <string name="nav_threads">Резьба</string>
+    <string name="nav_bearings">Подшипники</string>
+    <string name="nav_metals">Металлы</string>
+    <string name="nav_tolerances">Допуски</string>
+    <string name="search_global_hint">Поиск: M10, 6204, Ст45, 8.5, H7…</string>
+    <string name="theme_toggle_desc">Переключить тему оформления</string>
+    <string name="favorite_toggle_desc">Добавить в избранное</string>
+</resources>
