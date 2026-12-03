@@ -30,4 +30,3 @@ jobs:
         with:
           name: app-debug-apk
           path: '**/*.apk'
-          
