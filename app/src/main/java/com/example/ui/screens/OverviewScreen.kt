@@ -62,6 +62,7 @@ import com.example.data.catalog.TolerancesAndWorkshopCatalog
 import com.example.data.model.GlobalSearchHit
 import com.example.ui.components.MonoBadge
 import com.example.ui.components.TechSearchField
+import com.example.ui.components.WorkshopKnowledgeHub
 import com.example.ui.theme.MonoDataStyle
 import com.example.ui.viewmodel.WorkshopCalculatorType
 import com.example.ui.viewmodel.WorkshopUiState
@@ -264,7 +265,9 @@ fun OverviewScreen(
                     }
                 }
             }
-
+            item {
+                WorkshopKnowledgeHub()
+            }
             if (favoriteHits.isNotEmpty()) {
                 item {
                     Text(
